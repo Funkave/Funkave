@@ -1,4 +1,4 @@
-# Hi, I'm Luca Cavenago
+# Luca Cavenago
 
 Growth Marketing & Product Analytics professional based in Luxembourg, working at the intersection of marketing, technology and data.
 
